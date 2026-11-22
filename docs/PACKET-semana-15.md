@@ -1,6 +1,6 @@
 # PACKET — Semana 15 · MenúYA · Distribution
 
-> **Nota de honestidad:** escrito el 17 nov 2026, después de construir `/quincena` (rama `semana-15`, merge `5f0a52a`) y antes de publicar las piezas (jueves 19 nov, 8 pm). Lo que no cambia esta semana se queda en `PACKET-semana-14.md` y no se reescribe aquí. El plan y las decisiones están en el BUILDCHAT y en `DECISIONS.md`.
+> **Nota de honestidad:** escrito el 17 nov 2026, después de construir `/quincena` (rama `semana-15`, merge `5f0a52a`). Actualizado el 22 nov con los resultados: **la prueba de distribución no se hizo** (ver 7.5 y 7.6). Lo que no cambia esta semana se queda en `PACKET-semana-14.md` y no se reescribe aquí. El plan y las decisiones están en el BUILDCHAT y en `DECISIONS.md`.
 
 **Venture:** MenúYA, planeación de súper con presupuesto primero, para que la comida dure hasta el siguiente depósito
 **Autor:** Josep Ferré Gil (lente OPERATOR) · Equipo 7
@@ -31,6 +31,8 @@ Esta semana no elijo audiencia por intuición. Hay dos candidatos y una regla es
 
 > **"`menuyamx.xyz/quincena` funciona en producción, las 2 piezas se publican el jueves 19 nov a las 8 pm en grupos fuera de mi muestra de entrevistas, y cada respuesta queda registrada por etiqueta ("soy estudiante" / "trabajo y cobro por quincena"). Si al domingo 22 nov hay cero mensajes, ese cero se reporta como resultado."**
 
+**Resultado al 22 nov:** la primera mitad se cumplió (la página funciona en producción, verificada sin login y en celular). La segunda no: las piezas no se pusieron frente a la audiencia. Ver 7.6.
+
 ## 4. Mockup
 
 ![Pieza 1 — estudiantes](pieza1-estudiantes.png)
@@ -41,23 +43,23 @@ Esta semana no elijo audiencia por intuición. Hay dos candidatos y una regla es
 
 ```mermaid
 flowchart TD
-    A["Post en grupo de Facebook<br/>(fuera de la muestra de entrevistas)"] --> B["/quincena?g=est o ?g=trab<br/>3 pasos + ejemplo real + límites"]
+    A["QR al final de una entrevista en persona<br/>(Ibero o edificio)"] --> B["/quincena?g=est o ?g=trab<br/>3 pasos + ejemplo real + límites"]
     B --> C{"¿Le pica al botón?"}
     C -- No --> D["Se cuenta solo como visita<br/>(si Vercel la registra)"]
     C -- Sí --> E["WhatsApp con mensaje escrito<br/>y etiqueta del grupo"]
     E --> F{"¿Envía el mensaje?"}
     F -- Sí --> G["Josep responde a mano<br/>y lo anota: abrió → escribió"]
     F -- No --> D
-    G --> H["Primer grupo de enero<br/>(no se cobra por apartar)"]
+    G --> H["Lista de enero: 10 lugares en Santa Fe<br/>o lista de espera (gratis)"]
 ```
 
 ## 6. Swimlane: quién hace qué
 
 ```mermaid
-flowchart LR
-    subgraph P["👤 Persona del grupo"]
-        P1[Ve el post] --> P2[Abre /quincena]
-        P2 --> P3[Toca 'Quiero entrar']
+flowchart TB
+    subgraph P["👤 Persona entrevistada"]
+        P1[Escanea el QR] --> P2[Abre /quincena]
+        P2 --> P3[Toca 'Anotarme para enero']
         P3 --> P4[Envía el WhatsApp]
     end
     subgraph S["🌐 Sitio"]
@@ -65,7 +67,7 @@ flowchart LR
         S2 --> S3["Link wa.me con etiqueta"]
     end
     subgraph J["🧑‍💻 Josep (humano, aprueba todo)"]
-        J1["Publica jueves 8 pm<br/>con permiso del admin"] --> J2[Responde cada WhatsApp]
+        J1["Entrevista neutral y,<br/>al final, enseña el QR"] --> J2[Responde cada WhatsApp]
         J2 --> J3["Registra por etiqueta:<br/>esperado vs. real"]
     end
     J1 --> P1
@@ -137,27 +139,39 @@ flowchart LR
 | | Pieza 1 (A1) | Pieza 2 (B1) |
 |---|---|---|
 | Audiencia | Estudiantes foráneos | Trabajadores por quincena |
-| Canal | 1 grupo de Facebook de foráneos, fuera de la muestra, con permiso del admin | 1 grupo de roomies, fuera de la muestra, con permiso del admin |
-| Link | `menuyamx.xyz/quincena?g=est` | `menuyamx.xyz/quincena?g=trab` |
+| Canal planeado (17 nov) | 1 grupo de Facebook de foráneos, fuera de la muestra, con permiso del admin | 1 grupo de roomies, fuera de la muestra, con permiso del admin |
+| Canal corregido (17 nov) | En persona en la Ibero, al final de una entrevista neutral, con QR | En persona con trabajadores de mi edificio, con QR |
+| Link | `menuyamx.xyz/quincena?g=est` (QR) | `menuyamx.xyz/quincena?g=trab` (QR) |
 | Siguiente paso | WhatsApp con "(soy estudiante)" | WhatsApp con "(trabajo y cobro por quincena)" |
-| Cuándo | Jueves 19 nov, 8 pm | Jueves 19 nov, 8 pm |
+| ¿Se hizo? | **No** | **No** |
+
+**Por qué cambió el canal:** no uso Facebook y no quise publicar en mi Estado ni en grupos de WhatsApp de la escuela. Lo cambié a en persona, con el QR al final de cada entrevista para no sesgarla.
 
 **Por qué canales separados:** el post neutral de entrevistas va solo a los 4 grupos del brief. Si las piezas de MenúYA fueran a los mismos grupos, la gente llegaría a la entrevista sabiendo qué busco y el criterio 1 ("lo mencionan sin que se los pregunte") dejaría de valer.
 
 ### 7.6 Resultados honestos
 
-*Se llena el domingo 22 nov. No se publican nombres ni números de teléfono.*
+*Llenado el 22 nov. No se publican nombres ni números de teléfono.*
 
-| | Lo que espero | Lo que pasó |
+| | Lo que esperaba | Lo que pasó |
 |---|---|---|
-| Reacciones / comentarios | 0–5 por post | |
-| Mensajes "(soy estudiante)" | 0–2 | |
-| Mensajes "(trabajo y cobro por quincena)" | 0–2 | |
-| Visitas a `/quincena` (si Vercel las muestra) | — | |
-| Lo que mantengo | | |
-| Lo que cambio | | |
+| Piezas frente a la audiencia | 2 | **0.** No hice las entrevistas ni enseñé los QR |
+| Personas alcanzadas | 2–10 en persona | **0** |
+| Escaneos del QR / clics al WhatsApp | 0–3 | **0** (nadie de la audiencia vio el QR) |
+| Mensajes "(soy estudiante)" | 0–2 | **0** |
+| Mensajes "(trabajo y cobro por quincena)" | 0–2 | **0** |
+| Evidencia de audiencia real esta semana | — | **Ninguna.** Lo único que probó la página fue una persona sintética (Karla, simulación, 3 rondas) |
 
-Cero respuestas es un resultado y se reporta así.
+**Lo que esto significa:** este cero no dice nada sobre si la audiencia quiere MenúYA, porque nadie de la audiencia lo vio. Es un cero de ejecución, no de demanda. Es la segunda semana seguida en que el contacto con desconocidos no ocurre: el 10 nov tampoco publiqué. Mi regla del 30 nov (3 desconocidos por grupo) sigue sin datos.
+
+**Lo que mantengo:**
+- La página `/quincena`: después de 3 rondas del persona test, la promesa, el precio, el chat 1 a 1 y "lo que no prometemos" quedaron claros.
+- El ejemplo con precios reales y el cálculo con el máximo del rango.
+- El orden: primero entrevista neutral, al final el QR.
+
+**Lo que cambio:**
+- **Un canal que yo sí vaya a usar.** Escogí Facebook sin usar Facebook. El siguiente intento es en persona con fecha y lugar fijos, no "esta semana".
+- **Medir el ±15% antes de prometer más:** la lista completa de $1,500 que pidió Karla no existe hasta comparar una lista con un ticket real.
 
 ## 8. El proceso creativo, por roles
 
@@ -172,14 +186,14 @@ Cada rol es un chat separado de IA con una entrada, una salida y un control de c
 | **5. Revisión de estilo** | Pieza completa | Cambios sugeridos | Paleta, tipografía y tono iguales a las otras piezas |
 | **6. Revisión final (humano)** | Todo lo anterior | Aprobado / no aprobado | Josep la lee en su celular, revisa reglas del grupo y decide |
 
-**Este sprint en la práctica:** investigación y verificación las hice con los precios del 9 nov; la redacción y la imagen se hicieron en el chat de build; la verificación revisó que el total de $389 salga de sumar los máximos (también hay una prueba automática). Yo aprobé el texto y probé el link en el preview antes del merge.
+**Este sprint en la práctica (honesto):** los roles **no** corrieron en chats separados. Investigación, redacción, imagen y verificación se hicieron dentro del chat de build. El único rol que sí corrió aparte fue la **revisión con usuario**: el persona test en un chat nuevo, 3 rondas, y cada confusión reproducida se arregló y se volvió a probar. La verificación de claims sí existe como código: una prueba automática revisa que $389 sea la suma de los máximos y que la página no prometa ahorro. Yo aprobé cada cambio y lo probé en el preview y en producción antes de darlo por bueno.
 
 ## 9. Lo que NO construyo (esta semana)
 
 - **Formulario o base de datos de interesados:** el único paso siguiente es WhatsApp. Así no guardo datos personales en el sitio.
-- **Cuenta pública en redes:** no hace falta; las piezas van a grupos con permiso.
+- **Cuenta pública en redes:** no hace falta; el canal es en persona con QR.
 - **Cobro:** sigue sin RFC; no hay links de pago en las piezas.
-- **10 posts:** no hay cuota. 6 conceptos, 3 terminados, 2 probados.
+- **10 posts:** no hay cuota. 6 conceptos, 3 terminados, 0 probados con la audiencia (ver 7.6).
 - **Automatización de los roles:** son chats separados, sin framework de agentes.
 
 ## 10. Arquitectura y stack
@@ -194,7 +208,7 @@ Cada rol es un chat separado de IA con una entrada, una salida y un control de c
 
 ## 11. Plan de pruebas
 
-**Automáticas (`tests/quincena.test.ts`, 74/74 en total)**
+**Automáticas (`tests/quincena.test.ts`; 77/77 en total al 18 nov)**
 - [x] Solo `?g=est` y `?g=trab` cambian el grupo; cualquier otra cosa (incluido `est<script>`) es "web"
 - [x] El WhatsApp lleva la etiqueta correcta y va al número de MenúYA
 - [x] El ejemplo planea con el máximo de cada rango ($389)

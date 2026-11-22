@@ -370,3 +370,11 @@ Consequences / how we work with it:
   - Límite honesto: en la Ibero solo hay estudiantes, y los trabajadores del edificio quizá no son el perfil (20–30, roomies, Walmart). Se reporta así; la decisión del 30 nov queda más débil.
 - **Persona test (Karla, SIMULACIÓN):** ronda 1 no le picó; ronda 2 sí. Detalle en `docs/PERSONA_semana15.md`.
 - **Sin decidir:** si $49 al mes incluye una lista por cada quincena (2 al mes) o una sola.
+
+## 2026-11-22 · Cierre de la Semana 15 y siguiente paso
+
+- **Resultado honesto:** no hice las entrevistas ni enseñé los QR. **0 piezas frente a la audiencia, 0 escaneos, 0 mensajes.** Es un cero de ejecución, no de demanda. Es la segunda semana seguida sin contacto con desconocidos (10 nov y 19–22 nov).
+- **Lo que sí se probó:** `/quincena` en producción (sin login, celular, iPad), 77/77 pruebas, y el persona test con Karla (SIMULACIÓN): ronda 1 no le picó; rondas 2 y 3 sí.
+- **El proceso por roles** quedó diseñado en el PACKET (7 y 8). En la práctica, solo la revisión con usuario corrió en un chat aparte.
+- **La regla del 30 nov** (3 desconocidos por grupo) sigue sin datos. Si al 30 nov no hay entrevistas, la decisión de audiencia se pospone y se etiqueta "sin evidencia". No se elige por intuición.
+- **Siguiente paso:** 3 entrevistas en persona con lugar y fecha fijos (Ibero), QR al final. Antes de prometer el reparto completo de los $1,500: comparar 1 lista con 1 ticket real (antes del 5 dic).
