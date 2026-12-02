@@ -68,9 +68,39 @@ export default function AboutPage() {
         </ul>
       </section>
 
+      <section className="flex flex-col gap-3">
+        <h2 className="text-lg font-semibold">Objeciones de mi equipo y mi respuesta</h2>
+        <div className="rounded-2xl border border-neutral-200 bg-white p-4 text-sm">
+          <p className="text-neutral-900">
+            <b>Money y Technologist:</b> $49 podría ser poco para un servicio que hace una persona a mano.
+          </p>
+          <p className="mt-1 text-brand-dark">
+            → Me quedo en $49 hasta que la evidencia diga otra cosa. En v1, $49 es un costo de aprendizaje: lo que
+            necesito saber primero es si un desconocido paga, no cuánto.
+          </p>
+        </div>
+        <div className="rounded-2xl border border-neutral-200 bg-white p-4 text-sm">
+          <p className="text-neutral-900">
+            <b>Adversary:</b> MenúYA no ha demostrado ser distinto de Nu, Cheaf o los chatbots gratis, y lleva cero
+            pagos de desconocidos.
+          </p>
+          <p className="mt-1 text-brand-dark">
+            → Tiene razón en lo que falta: ningún «sí» cuenta hasta que un desconocido paga con su propio dinero. Lo
+            distinto es el chequeo del día 9, que hoy hago yo a mano. Si 3 desconocidos no lo reconocen como problema,
+            el problema es la audiencia.
+          </p>
+        </div>
+        <p className="text-xs text-neutral-500">
+          Disenso preservado del Packet de la Semana 14. El disenso es dato, no se borra.
+        </p>
+      </section>
+
       <footer className="flex flex-col items-center gap-2 text-sm text-neutral-600">
         <Link href="/pricing" className="font-semibold text-brand underline">
           Ver planes
+        </Link>
+        <Link href="/docs" className="underline">
+          Shadow clause y docs
         </Link>
         <Link href="/privacidad" className="underline">
           Aviso de privacidad
