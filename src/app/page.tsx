@@ -5,11 +5,12 @@ export default function Home() {
     <main className="flex flex-1 flex-col justify-center gap-8 py-12">
       <p className="text-sm font-semibold uppercase tracking-wide text-brand">MenúYA</p>
       <h1 className="text-3xl font-bold leading-tight">
-        MenúYA — ¿Cuánto se te va en comida que tiras?
+        Tu súper que te alcanza hasta tu siguiente depósito
       </h1>
       <p className="text-lg text-neutral-700">
-        Registra en un toque lo que tiras y lo que compras sin planear. En dos semanas ves
-        cuántos pesos ahorraste, sin adivinar.
+        Dinos cuánto te llega y cada cuándo. Te mandamos por WhatsApp una lista con precios
+        de Walmart que deja un 15% de colchón, para que no te quedes sin comida antes del
+        siguiente depósito.
       </p>
       <Link
         href="/entrar"

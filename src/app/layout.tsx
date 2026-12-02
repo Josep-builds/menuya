@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MenúYA — Contador de Ahorro",
-  description: "¿Cuánto se te va en comida que tiras? Versión de prueba con datos de demostración.",
+  title: "MenúYA — Tu súper hasta tu siguiente depósito",
+  description: "Lista del súper con presupuesto que te alcanza hasta tu siguiente depósito. Versión de prueba con datos de demostración.",
 };
 
 export const viewport: Viewport = {
