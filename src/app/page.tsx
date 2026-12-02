@@ -1,5 +1,14 @@
 import Link from "next/link";
 
+const SECCIONES = [
+  { href: "/quincena", t: "Producto", d: "Cómo funciona y el WhatsApp para apartar" },
+  { href: "/pricing", t: "Precios y simulador", d: "Free $0 · Student $49 al mes" },
+  { href: "/about", t: "Por qué $49", d: "Memo 10:1" },
+  { href: "/entrar", t: "Demo de la app", d: "Entra con Google · datos de demostración" },
+  { href: "/tablero", t: "Tablero honesto", d: "Usuarios reales, fechas cumplidas y falladas" },
+  { href: "/docs", t: "Docs y bitácora", d: "Packet, shadow clause, prompts, pruebas, V2" },
+];
+
 export default function Home() {
   return (
     <main className="flex flex-1 flex-col justify-center gap-8 py-12">
@@ -13,11 +22,25 @@ export default function Home() {
         siguiente depósito.
       </p>
       <Link
-        href="/entrar"
+        href="/quincena"
         className="block w-full rounded-2xl bg-brand py-4 text-center text-lg font-semibold text-white hover:bg-brand-dark"
       >
         Empezar
       </Link>
+
+      <nav aria-label="Todo MenúYA" className="grid grid-cols-2 gap-3">
+        {SECCIONES.map((s) => (
+          <Link
+            key={s.href}
+            href={s.href}
+            className="rounded-2xl border border-neutral-200 bg-white p-3 hover:border-brand"
+          >
+            <span className="block font-semibold text-neutral-900">{s.t}</span>
+            <span className="block text-xs text-neutral-500">{s.d}</span>
+          </Link>
+        ))}
+      </nav>
+
       <p className="text-center text-sm text-neutral-500">
         Versión de prueba · datos de demostración
       </p>
