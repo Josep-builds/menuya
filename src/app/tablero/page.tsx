@@ -76,7 +76,7 @@ export default function TableroPage() {
       <section className="rounded-2xl border-2 border-brand bg-white p-5">
         <h2 className="text-lg font-semibold">Siguiente prueba</h2>
         <ol className="mt-2 flex list-decimal flex-col gap-1 pl-5 text-neutral-700">
-          <li>Prueba del ticket en Walmart con U2: comparar la lista contra un ticket real (±15%). Agendada con otra persona, no la cancelo solo.</li>
+          <li>Prueba del ticket en Walmart con U2: comparar la lista contra un ticket real (±15%). Fecha por confirmar con U2; una vez agendada, no la cancelo solo.</li>
           <li>U1, U2 y 3 amigos más me presentan cada uno a un foráneo que yo no conozca.</li>
           <li>3 conversaciones en las semanas 2–3 de clases. Cuenta como «sí» un episodio real en los últimos 2 depósitos.</li>
         </ol>
