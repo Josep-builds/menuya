@@ -9,6 +9,9 @@ export const metadata: Metadata = {
 const REPO = "https://github.com/Josep-builds/menuya/blob/main/docs";
 
 const DOCS = [
+  { f: "PACKET_josepferre.pdf", t: "Packet final Demo Day (PDF, con anexos)" },
+  { f: "PACKET-semana-17.md", t: "Packet Semana 17 · Demo Day" },
+  { f: "PERSONA_josepferre.pdf", t: "Persona tests (PDF, simulados)" },
   { f: "PACKET.md", t: "Packet original (Semana 13)" },
   { f: "PACKET-semana-14.md", t: "Packet Semana 14 · precios y Blueprint" },
   { f: "PACKET-semana-15.md", t: "Packet Semana 15 · distribución y proceso creativo" },

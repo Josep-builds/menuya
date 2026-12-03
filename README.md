@@ -15,7 +15,9 @@ Lista del súper con presupuesto que te alcanza hasta tu siguiente depósito, pa
 | Demo de la app (Google sign-in, datos de demostración) | [`/entrar`](https://menuyamx.xyz/entrar) |
 | Tablero honesto: usuarios reales, fechas, siguiente prueba | [`/tablero`](https://menuyamx.xyz/tablero) |
 | Shadow clause, transferencia, roadmap V2 | [`/docs`](https://menuyamx.xyz/docs) |
-| Packets (semanas 13–15) | [`docs/PACKET.md`](docs/PACKET.md) · [`docs/PACKET-semana-14.md`](docs/PACKET-semana-14.md) · [`docs/PACKET-semana-15.md`](docs/PACKET-semana-15.md) |
+| Packet final Demo Day | [`docs/PACKET_josepferre.pdf`](docs/PACKET_josepferre.pdf) · [`docs/PACKET-semana-17.md`](docs/PACKET-semana-17.md) |
+| Persona (simulada) | [`docs/PERSONA_josepferre.pdf`](docs/PERSONA_josepferre.pdf) |
+| Packets anteriores (semanas 13–15) | [`docs/PACKET.md`](docs/PACKET.md) · [`docs/PACKET-semana-14.md`](docs/PACKET-semana-14.md) · [`docs/PACKET-semana-15.md`](docs/PACKET-semana-15.md) |
 | Decisiones | [`docs/DECISIONS.md`](docs/DECISIONS.md) |
 | Biblioteca de prompts | [`docs/BUILD_PROMPT.md`](docs/BUILD_PROMPT.md) |
 | Sesiones con usuarios (sin nombres) | [`docs/SESSIONS.md`](docs/SESSIONS.md) |
